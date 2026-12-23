@@ -50,7 +50,7 @@ describe('purchase workflow', () => {
     })
 
     it('should return 201', async () => {   
-        const body = {userId: 1, gameId: 1}
+        const body = {userId: 1, gameId: 2}
         const response = await request(app.getHttpServer())
         .post('/transactions/purchase')
         .send(body)
